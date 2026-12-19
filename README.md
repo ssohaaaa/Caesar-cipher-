@@ -1,4 +1,4 @@
-# Caesar-cipher-
+# Caesar-cipher
 # Caesar Cipher Encryption
 
 A simple Caesar Cipher encryption program written in Java.
